@@ -1,0 +1,114 @@
+Processed,Method,URI,Flags
+TRUE,GET,https://demo.owasp-juice.shop/,Seed
+TRUE,GET,https://demo.owasp-juice.shop/robots.txt,Seed
+TRUE,GET,https://demo.owasp-juice.shop/sitemap.xml,Seed
+TRUE,GET,https://demo.owasp-juice.shop/ftp,
+TRUE,GET,https://demo.owasp-juice.shop/assets/public/favicon_js.ico,
+FALSE,GET,https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css,Out of Scope
+TRUE,GET,https://demo.owasp-juice.shop/styles.css,
+FALSE,GET,https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js,Out of Scope
+FALSE,GET,https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js,Out of Scope
+TRUE,GET,https://demo.owasp-juice.shop/runtime.js,
+TRUE,GET,https://demo.owasp-juice.shop/polyfills.js,
+TRUE,GET,https://demo.owasp-juice.shop/vendor.js,
+TRUE,GET,https://demo.owasp-juice.shop/main.js,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/quarantine,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/acquisitions.md,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/announcement_encrypted.md,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/coupons_2013.md.bak,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/eastere.gg,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/encrypt.pyc,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/incident-support.kdbx,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/legal.md,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/order_9543-646c763f19903ff7.pdf,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/order_ad9b-fc15de16b736d515.pdf,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/package-lock.json.bak,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/package.json.bak,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/suspicious_errors.yml,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/fileServer.js:59:18,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/fileServer.js:43:13,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/layer.js:95:5,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/index.js:328:13,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/index.js:286:9,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/index.js:365:14,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/index.js:376:14,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/index.js:421:3,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/index.js:280:10,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/index.js:145:39,
+FALSE,GET,https://owasp.org/,Out of Scope
+FALSE,GET,https://owasp-juice.shop/,Out of Scope
+FALSE,GET,https://www.googleapis.com/oauth2/v1/userinfo?alt=json,Out of Scope
+FALSE,GET,https://github.com/juice-shop/juice-shop,Out of Scope
+FALSE,GET,https://ponzico.win/ponzico.pdf,Out of Scope
+FALSE,GET,https://www.sec.gov/investor/alerts/ia_virtualcurrencies.pdf,Out of Scope
+FALSE,GET,https://accounts.google.com/o/oauth2/v2/auth?client_id=$,Out of Scope
+FALSE,GET,https://www.freeprivacypolicy.com/,Out of Scope
+FALSE,GET,https://blockchain.info/address/1AbKfgvw9psQ41NbLi8kufDQTezwG8DRZm,Out of Scope
+FALSE,GET,https://explorer.dash.org/address/Xr556RzuwX6hg5EGpkybbv5RanJoZN17kW,Out of Scope
+FALSE,GET,https://etherscan.io/address/0x0f933ab9fcaaa782d0279c300d73750e1311eae6,Out of Scope
+FALSE,GET,https://pwning.owasp-juice.shop/companion-guide/latest/part3/donations.html,Out of Scope
+FALSE,GET,http://shop.spreadshirt.com/juiceshop,Out of Scope
+FALSE,GET,http://shop.spreadshirt.de/juiceshop,Out of Scope
+FALSE,GET,https://www.stickeryou.com/products/owasp-juice-shop/794,Out of Scope
+FALSE,GET,http://leanpub.com/juice-shop,Out of Scope
+FALSE,GET,https://opensea.io/collection/juice-shop,Out of Scope
+FALSE,GET,https://twitter.com/,Out of Scope
+FALSE,GET,https://twitter.com/intent/tweet?text,Out of Scope
+FALSE,GET,http://www.w3.org/2000/svg,Out of Scope
+FALSE,GET,https://testnets.opensea.io/assets/mumbai/0xf4817631372dca68a25a18eb7a0b36d54f3dbcf7/0,Out of Scope
+FALSE,GET,https://testnets.opensea.io/0x8343d2eb2B13A2495De435a1b15e85b98115Ce05,Out of Scope
+FALSE,GET,https://docs.google.com/forms/d/e/1FAIpQLSdaNEuz0dzFA2sexCa0AJ4QOb2OYdEL04eQOLFD2Y4T-BW6ag/viewform?entry.384948954&usp=pp_url,Out of Scope
+FALSE,GET,http://fizzed.com/oss/font-mfizz,Out of Scope
+FALSE,GET,http://fizzed.com/,Out of Scope
+FALSE,GET,http://twitter.com/fizzed_inc,Out of Scope
+FALSE,GET,https://github.com/primer/github-syntax-light,Out of Scope
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/favicon_js.ico,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/styles.css,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/runtime.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/polyfills.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/vendor.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/main.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/favicon_js.ico,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/styles.css,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/runtime.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/polyfills.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/vendor.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/main.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/favicon_js.ico,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/styles.css,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/runtime.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/polyfills.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/vendor.js,
+FALSE,GET,https://youtube.com/embed/$,Out of Scope
+FALSE,GET,https://player.vimeo.com/video/$,Out of Scope
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/main.js,
+FALSE,GET,https://socket.io/docs/v3/migrating-from-2-x-to-3-0/,Out of Scope
+FALSE,GET,https://angular.dev/best-practices/security,Out of Scope
+FALSE,GET,http://www.w3.org/1999/xhtml,Out of Scope
+FALSE,GET,http://www.w3.org/1999/xlink,Out of Scope
+FALSE,GET,http://www.w3.org/XML/1998/namespace,Out of Scope
+FALSE,GET,http://www.w3.org/2000/xmlns/,Out of Scope
+FALSE,GET,http://www.w3.org/1998/Math/MathML,Out of Scope
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/assets/public/favicon_js.ico,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/styles.css,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/runtime.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/polyfills.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/vendor.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/main.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/assets/public/favicon_js.ico,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/styles.css,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/runtime.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/polyfills.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/vendor.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/main.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/assets/public/favicon_js.ico,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/styles.css,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/runtime.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/polyfills.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/vendor.js,
+TRUE,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/main.js,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/quarantine/juicy_malware_linux_amd_64.url,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/quarantine/juicy_malware_linux_arm_64.url,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/quarantine/juicy_malware_macos_64.url,
+TRUE,GET,https://demo.owasp-juice.shop/ftp/quarantine/juicy_malware_windows_64.exe.url,

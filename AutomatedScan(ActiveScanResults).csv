@@ -1,0 +1,173 @@
+ID,Req. Timestamp,Resp. Timestamp,Method,URL,Code,Reason,RTT,Size Resp. Header,Size Resp. Body
+283,Thu Nov 27 19:27:26 PKT 2025,Thu Nov 27 19:27:27 PKT 2025,GET,https://demo.owasp-juice.shop/2853989818064466955,200,OK,1364,989,75055
+284,Thu Nov 27 19:27:27 PKT 2025,Thu Nov 27 19:27:28 PKT 2025,GET,https://demo.owasp-juice.shop/3991327479971408978,200,OK,635,985,75055
+286,Thu Nov 27 19:27:28 PKT 2025,Thu Nov 27 19:27:28 PKT 2025,GET,https://demo.owasp-juice.shop/api/4952867904422686542,500,Internal Server Error,206,890,1703
+288,Thu Nov 27 19:27:28 PKT 2025,Thu Nov 27 19:27:29 PKT 2025,GET,https://demo.owasp-juice.shop/api/Challenges/2786521901849701826,401,Unauthorized,739,921,234
+290,Thu Nov 27 19:27:29 PKT 2025,Thu Nov 27 19:27:29 PKT 2025,GET,https://demo.owasp-juice.shop/api/Quantitys/4579109326501136100,403,Forbidden,272,958,39
+292,Thu Nov 27 19:27:29 PKT 2025,Thu Nov 27 19:27:31 PKT 2025,GET,https://demo.owasp-juice.shop/app/4189304214799115203,200,OK,1692,977,75055
+293,Thu Nov 27 19:27:31 PKT 2025,Thu Nov 27 19:27:31 PKT 2025,GET,https://demo.owasp-juice.shop/app/892841911156977220,200,OK,258,973,75055
+295,Thu Nov 27 19:27:31 PKT 2025,Thu Nov 27 19:27:31 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/3167409342634561333,200,OK,240,973,75055
+296,Thu Nov 27 19:27:31 PKT 2025,Thu Nov 27 19:27:32 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/4470721372990937714,200,OK,244,973,75055
+298,Thu Nov 27 19:27:32 PKT 2025,Thu Nov 27 19:27:32 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/routes/9202378472040449854,200,OK,311,973,75055
+299,Thu Nov 27 19:27:32 PKT 2025,Thu Nov 27 19:27:32 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/routes/7065371938903843672,200,OK,299,973,75055
+301,Thu Nov 27 19:27:32 PKT 2025,Thu Nov 27 19:27:32 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/routes/assets/4244331717998119910,200,OK,243,973,75055
+302,Thu Nov 27 19:27:32 PKT 2025,Thu Nov 27 19:27:34 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/routes/assets/4942715572767117110,200,OK,1682,973,75055
+304,Thu Nov 27 19:27:34 PKT 2025,Thu Nov 27 19:27:36 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/3014848249694413715,200,OK,1516,973,75055
+305,Thu Nov 27 19:27:36 PKT 2025,Thu Nov 27 19:27:37 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/4383181505220958475,200,OK,923,977,75055
+307,Thu Nov 27 19:27:37 PKT 2025,Thu Nov 27 19:27:37 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/assets/5915755210281903394,200,OK,743,973,75055
+308,Thu Nov 27 19:27:37 PKT 2025,Thu Nov 27 19:27:38 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/assets/6834287497636923118,200,OK,604,973,75055
+310,Thu Nov 27 19:27:38 PKT 2025,Thu Nov 27 19:27:39 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/assets/public/2125581059109962931,200,OK,600,981,75055
+311,Thu Nov 27 19:27:39 PKT 2025,Thu Nov 27 19:27:39 PKT 2025,GET,https://demo.owasp-juice.shop/app/build/routes/assets/public/assets/public/8705210331571561643,200,OK,597,981,75055
+313,Thu Nov 27 19:27:39 PKT 2025,Thu Nov 27 19:27:40 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/682929362850831717,200,OK,491,981,75055
+314,Thu Nov 27 19:27:40 PKT 2025,Thu Nov 27 19:27:40 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/2033966641437326361,200,OK,480,977,75055
+316,Thu Nov 27 19:27:40 PKT 2025,Thu Nov 27 19:27:41 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/4171040656294919305,200,OK,480,977,75055
+317,Thu Nov 27 19:27:41 PKT 2025,Thu Nov 27 19:27:41 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/26468475135587282,200,OK,837,977,75055
+319,Thu Nov 27 19:27:41 PKT 2025,Thu Nov 27 19:27:42 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/6558673048223668649,200,OK,750,981,75055
+320,Thu Nov 27 19:27:42 PKT 2025,Thu Nov 27 19:27:43 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/9021141362357018238,200,OK,552,981,75055
+322,Thu Nov 27 19:27:43 PKT 2025,Thu Nov 27 19:27:43 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/7689782869421449352,200,OK,502,977,75055
+323,Thu Nov 27 19:27:43 PKT 2025,Thu Nov 27 19:27:44 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/4228479538979616284,200,OK,598,977,75055
+325,Thu Nov 27 19:27:44 PKT 2025,Thu Nov 27 19:27:45 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/1807488669073676878,200,OK,668,981,75055
+326,Thu Nov 27 19:27:45 PKT 2025,Thu Nov 27 19:27:45 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/7419316161298065985,200,OK,703,981,75055
+328,Thu Nov 27 19:27:45 PKT 2025,Thu Nov 27 19:27:46 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/5718269346316588258,200,OK,476,981,75055
+329,Thu Nov 27 19:27:46 PKT 2025,Thu Nov 27 19:27:46 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/5488209257770422893,200,OK,472,973,75055
+331,Thu Nov 27 19:27:46 PKT 2025,Thu Nov 27 19:27:47 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/assets/3638470522236937672,200,OK,619,973,75055
+332,Thu Nov 27 19:27:47 PKT 2025,Thu Nov 27 19:27:47 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/assets/2409243217807285622,200,OK,562,981,75055
+334,Thu Nov 27 19:27:47 PKT 2025,Thu Nov 27 19:27:48 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/assets/public/51601777811929954,200,OK,490,985,75055
+335,Thu Nov 27 19:27:48 PKT 2025,Thu Nov 27 19:27:48 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/express/lib/router/assets/public/assets/public/2822865247720012195,200,OK,521,985,75055
+337,Thu Nov 27 19:27:48 PKT 2025,Thu Nov 27 19:27:49 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/6149730319992185076,200,OK,640,985,75055
+338,Thu Nov 27 19:27:49 PKT 2025,Thu Nov 27 19:27:50 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/2125570565635706799,200,OK,477,985,75055
+340,Thu Nov 27 19:27:50 PKT 2025,Thu Nov 27 19:27:50 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/5371664833047010331,200,OK,346,977,75055
+341,Thu Nov 27 19:27:50 PKT 2025,Thu Nov 27 19:27:52 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/4407603020628716042,200,OK,1571,977,75055
+343,Thu Nov 27 19:27:52 PKT 2025,Thu Nov 27 19:27:53 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/3893868530858285352,200,OK,1098,973,75055
+344,Thu Nov 27 19:27:53 PKT 2025,Thu Nov 27 19:27:54 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/1671316979885375636,200,OK,1071,981,75055
+346,Thu Nov 27 19:27:54 PKT 2025,Thu Nov 27 19:27:55 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/assets/7250664084990661413,200,OK,945,973,75055
+347,Thu Nov 27 19:27:55 PKT 2025,Thu Nov 27 19:27:55 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/assets/8577147892628003376,200,OK,730,989,75055
+349,Thu Nov 27 19:27:55 PKT 2025,Thu Nov 27 19:27:56 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/assets/public/3200503007075693975,200,OK,624,973,75055
+350,Thu Nov 27 19:27:56 PKT 2025,Thu Nov 27 19:27:57 PKT 2025,GET,https://demo.owasp-juice.shop/app/node_modules/serve-index/assets/public/assets/public/5793136014579557152,200,OK,633,973,75055
+352,Thu Nov 27 19:27:57 PKT 2025,Thu Nov 27 19:27:57 PKT 2025,GET,https://demo.owasp-juice.shop/assets/7774809398571279630,200,OK,624,981,75055
+353,Thu Nov 27 19:27:57 PKT 2025,Thu Nov 27 19:27:58 PKT 2025,GET,https://demo.owasp-juice.shop/assets/6185138864837398095,200,OK,486,985,75055
+355,Thu Nov 27 19:27:58 PKT 2025,Thu Nov 27 19:27:58 PKT 2025,GET,https://demo.owasp-juice.shop/assets/i18n/2806136871710095127,200,OK,476,1040,75055
+356,Thu Nov 27 19:27:58 PKT 2025,Thu Nov 27 19:27:59 PKT 2025,GET,https://demo.owasp-juice.shop/assets/i18n/3739304546520731445,200,OK,491,1036,75055
+358,Thu Nov 27 19:27:59 PKT 2025,Thu Nov 27 19:27:59 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/2155819970160663435,200,OK,460,981,75055
+359,Thu Nov 27 19:27:59 PKT 2025,Thu Nov 27 19:28:00 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/6928116949587951046,200,OK,460,981,75055
+361,Thu Nov 27 19:28:00 PKT 2025,Thu Nov 27 19:28:00 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/images/7028656225194629762,200,OK,482,1028,75055
+362,Thu Nov 27 19:28:00 PKT 2025,Thu Nov 27 19:28:01 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/images/1929433493311946618,200,OK,457,1028,75055
+364,Thu Nov 27 19:28:01 PKT 2025,Thu Nov 27 19:28:01 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/images/products/9210395053838435171,200,OK,454,1036,75055
+365,Thu Nov 27 19:28:01 PKT 2025,Thu Nov 27 19:28:02 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/images/products/4108003946921319996,200,OK,370,1036,75055
+367,Thu Nov 27 19:28:02 PKT 2025,Thu Nov 27 19:28:02 PKT 2025,GET,https://demo.owasp-juice.shop/ftp/1752239412002258882,403,Forbidden,194,848,1865
+369,Thu Nov 27 19:28:02 PKT 2025,Thu Nov 27 19:28:02 PKT 2025,GET,https://demo.owasp-juice.shop/ftp/quarantine/7089741071187806491,404,Not Found,186,848,1060
+371,Thu Nov 27 19:28:02 PKT 2025,Thu Nov 27 19:28:02 PKT 2025,GET,https://demo.owasp-juice.shop/rest/52802525646775628,500,Internal Server Error,491,886,1701
+373,Thu Nov 27 19:28:02 PKT 2025,Thu Nov 27 19:28:03 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/5505520226735597589,500,Internal Server Error,534,890,1717
+375,Thu Nov 27 19:28:03 PKT 2025,Thu Nov 27 19:28:04 PKT 2025,GET,https://demo.owasp-juice.shop/rest/products/1174658289896312880,500,Internal Server Error,811,890,1723
+377,Thu Nov 27 19:28:04 PKT 2025,Thu Nov 27 19:28:05 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/4410299013837398122,400,Bad Request,1597,757,40
+379,Thu Nov 27 19:28:05 PKT 2025,Thu Nov 27 19:28:06 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/web.xml,200,OK,782,973,75055
+380,Thu Nov 27 19:28:06 PKT 2025,Thu Nov 27 19:28:07 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/applicationContext.xml,200,OK,520,973,75055
+381,Thu Nov 27 19:28:07 PKT 2025,Thu Nov 27 19:28:07 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/favicon_js/ico.class,200,OK,432,977,75055
+382,Thu Nov 27 19:28:08 PKT 2025,Thu Nov 27 19:28:09 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/cdnjs/cloudflare/com.class,200,OK,627,977,75055
+383,Thu Nov 27 19:28:09 PKT 2025,Thu Nov 27 19:28:10 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/3/1/0.class,200,OK,964,981,75055
+384,Thu Nov 27 19:28:10 PKT 2025,Thu Nov 27 19:28:11 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/cookieconsent/min/css.class,200,OK,1831,981,75055
+385,Thu Nov 27 19:28:11 PKT 2025,Thu Nov 27 19:28:12 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/cookieconsent/min/js.class,200,OK,823,981,75055
+386,Thu Nov 27 19:28:12 PKT 2025,Thu Nov 27 19:28:13 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/2/2/4.class,200,OK,1096,981,75055
+387,Thu Nov 27 19:28:13 PKT 2025,Thu Nov 27 19:28:14 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/jquery/min/js.class,200,OK,916,993,75055
+388,Thu Nov 27 19:28:14 PKT 2025,Thu Nov 27 19:28:15 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/window/addEventListener.class,200,OK,745,993,75055
+389,Thu Nov 27 19:28:15 PKT 2025,Thu Nov 27 19:28:17 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/window/cookieconsent/initialise.class,200,OK,1904,977,75055
+390,Thu Nov 27 19:28:17 PKT 2025,Thu Nov 27 19:28:18 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/www/youtube/com.class,200,OK,819,989,75055
+391,Thu Nov 27 19:28:18 PKT 2025,Thu Nov 27 19:28:19 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/69/5241935484.class,200,OK,1590,973,75055
+392,Thu Nov 27 19:28:19 PKT 2025,Thu Nov 27 19:28:20 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/163/4758064516.class,200,OK,806,977,75055
+393,Thu Nov 27 19:28:20 PKT 2025,Thu Nov 27 19:28:22 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/93/9516129032.class,200,OK,1762,977,75055
+394,Thu Nov 27 19:28:22 PKT 2025,Thu Nov 27 19:28:24 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/96/4776699029.class,200,OK,1872,973,75055
+395,Thu Nov 27 19:28:24 PKT 2025,Thu Nov 27 19:28:27 PKT 2025,GET,https://demo.owasp-juice.shop/WEB-INF/classes/126/3398058252.class,200,OK,2948,985,75055
+396,Thu Nov 27 19:28:52 PKT 2025,Thu Nov 27 19:28:53 PKT 2025,POST,https://demo.owasp-juice.shop/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input,200,OK,1587,981,75055
+397,Thu Nov 27 19:28:53 PKT 2025,Thu Nov 27 19:28:54 PKT 2025,POST,https://demo.owasp-juice.shop/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input,200,OK,463,981,75055
+398,Thu Nov 27 19:28:54 PKT 2025,Thu Nov 27 19:28:54 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,513,1028,75055
+399,Thu Nov 27 19:29:10 PKT 2025,Thu Nov 27 19:29:11 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,1415,1037,75055
+400,Thu Nov 27 19:29:11 PKT 2025,Thu Nov 27 19:29:12 PKT 2025,GET,https://demo.owasp-juice.shop/runtime.js,200,OK,200,1042,3339
+401,Thu Nov 27 19:29:11 PKT 2025,Thu Nov 27 19:29:12 PKT 2025,GET,https://demo.owasp-juice.shop/polyfills.js,200,OK,920,1045,34844
+402,Thu Nov 27 19:29:11 PKT 2025,Thu Nov 27 19:29:12 PKT 2025,GET,https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css,200,OK,974,939,4064
+403,Thu Nov 27 19:29:11 PKT 2025,Thu Nov 27 19:29:12 PKT 2025,GET,https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js,200,OK,971,962,20808
+404,Thu Nov 27 19:29:11 PKT 2025,Thu Nov 27 19:29:13 PKT 2025,GET,https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js,200,OK,1408,965,85578
+405,Thu Nov 27 19:29:15 PKT 2025,Thu Nov 27 19:29:22 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/favicon_js.ico,200,OK,6892,1024,15086
+406,Thu Nov 27 19:29:20 PKT 2025,Thu Nov 27 19:29:22 PKT 2025,GET,https://demo.owasp-juice.shop/?name=abc,200,OK,2687,1033,75055
+407,Thu Nov 27 19:29:23 PKT 2025,Thu Nov 27 19:29:23 PKT 2025,GET,https://demo.owasp-juice.shop/runtime.js,200,OK,283,1042,3339
+408,Thu Nov 27 19:29:11 PKT 2025,Thu Nov 27 19:29:26 PKT 2025,GET,https://demo.owasp-juice.shop/main.js,200,OK,14283,1047,450237
+409,Thu Nov 27 19:29:23 PKT 2025,Thu Nov 27 19:29:26 PKT 2025,GET,https://demo.owasp-juice.shop/polyfills.js,200,OK,3158,1044,34844
+410,Thu Nov 27 19:29:32 PKT 2025,Thu Nov 27 19:29:49 PKT 2025,GET,https://demo.owasp-juice.shop/?class.module.classLoader.DefaultAssertionStatus=nonsense,200,OK,17289,1033,75055
+411,Thu Nov 27 19:29:49 PKT 2025,Thu Nov 27 19:29:50 PKT 2025,POST,https://demo.owasp-juice.shop/,200,OK,242,1040,75055
+412,Thu Nov 27 19:29:50 PKT 2025,Thu Nov 27 19:29:50 PKT 2025,GET,https://demo.owasp-juice.shop/latest/meta-data/,404,Not Found,160,214,196
+413,Thu Nov 27 19:29:50 PKT 2025,Thu Nov 27 19:29:50 PKT 2025,GET,https://demo.owasp-juice.shop/latest/meta-data/,404,Not Found,169,214,196
+414,Thu Nov 27 19:29:50 PKT 2025,Thu Nov 27 19:29:50 PKT 2025,GET,https://demo.owasp-juice.shop/computeMetadata/v1/,404,Not Found,419,214,196
+415,Thu Nov 27 19:29:50 PKT 2025,Thu Nov 27 19:29:51 PKT 2025,GET,https://demo.owasp-juice.shop/computeMetadata/v1/,404,Not Found,604,214,196
+416,Thu Nov 27 19:29:51 PKT 2025,Thu Nov 27 19:29:51 PKT 2025,GET,https://demo.owasp-juice.shop/opc/v1/instance/,404,Not Found,160,214,196
+417,Thu Nov 27 19:29:51 PKT 2025,Thu Nov 27 19:29:51 PKT 2025,GET,https://demo.owasp-juice.shop/opc/v1/instance/,404,Not Found,149,214,196
+418,Thu Nov 27 19:29:51 PKT 2025,Thu Nov 27 19:29:52 PKT 2025,GET,https://demo.owasp-juice.shop/latest/meta-data/,404,Not Found,335,214,196
+419,Thu Nov 27 19:29:52 PKT 2025,Thu Nov 27 19:29:52 PKT 2025,GET,https://demo.owasp-juice.shop/latest/meta-data/,404,Not Found,313,214,196
+420,Thu Nov 27 19:29:52 PKT 2025,Thu Nov 27 19:29:52 PKT 2025,GET,https://demo.owasp-juice.shop/metadata/instance,404,Not Found,254,214,196
+421,Thu Nov 27 19:29:52 PKT 2025,Thu Nov 27 19:29:54 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,2091,1028,75055
+422,Thu Nov 27 19:29:54 PKT 2025,Thu Nov 27 19:29:55 PKT 2025,GET,https://demo.owasp-juice.shop/elmah.axd,200,OK,311,1032,75055
+423,Thu Nov 27 19:29:54 PKT 2025,Thu Nov 27 19:29:59 PKT 2025,GET,https://demo.owasp-juice.shop/trace.axd,200,OK,4714,1029,75055
+424,Thu Nov 27 19:29:59 PKT 2025,Thu Nov 27 19:30:00 PKT 2025,GET,https://demo.owasp-juice.shop/.htaccess,403,Forbidden,582,214,199
+425,Thu Nov 27 19:30:20 PKT 2025,Thu Nov 27 19:30:22 PKT 2025,GET,https://demo.owasp-juice.shop/actuator/health,200,OK,1929,1029,75055
+426,Thu Nov 27 19:30:20 PKT 2025,Thu Nov 27 19:30:22 PKT 2025,GET,https://demo.owasp-juice.shop/zap6523412749403970002,200,OK,1990,1029,75055
+427,Thu Nov 27 19:30:22 PKT 2025,Thu Nov 27 19:30:23 PKT 2025,GET,https://demo.owasp-juice.shop/actuator/health,200,OK,1116,1028,75055
+428,Thu Nov 27 19:30:22 PKT 2025,Thu Nov 27 19:30:23 PKT 2025,GET,https://demo.owasp-juice.shop/.zap1151489802036778583,200,OK,1111,1028,75055
+429,Thu Nov 27 19:30:23 PKT 2025,Thu Nov 27 19:30:24 PKT 2025,GET,https://demo.owasp-juice.shop/lfm.php,200,OK,582,1032,75055
+430,Thu Nov 27 19:30:24 PKT 2025,Thu Nov 27 19:30:25 PKT 2025,GET,https://demo.owasp-juice.shop/.idea/WebServers.xml,200,OK,1255,1036,75055
+431,Thu Nov 27 19:30:25 PKT 2025,Thu Nov 27 19:30:26 PKT 2025,GET,https://demo.owasp-juice.shop/config/databases.yml,200,OK,936,1028,75055
+432,Thu Nov 27 19:30:26 PKT 2025,Thu Nov 27 19:30:27 PKT 2025,GET,https://demo.owasp-juice.shop/config/database.yml,200,OK,1049,1028,75055
+433,Thu Nov 27 19:30:27 PKT 2025,Thu Nov 27 19:30:30 PKT 2025,GET,https://demo.owasp-juice.shop/.git/config,200,OK,2508,1028,75055
+434,Thu Nov 27 19:30:30 PKT 2025,Thu Nov 27 19:30:33 PKT 2025,GET,https://demo.owasp-juice.shop/.svn/entries,200,OK,2981,1028,75055
+435,Thu Nov 27 19:30:33 PKT 2025,Thu Nov 27 19:30:36 PKT 2025,GET,https://demo.owasp-juice.shop/.svn/wc.db,200,OK,3244,1029,75055
+436,Thu Nov 27 19:30:36 PKT 2025,Thu Nov 27 19:30:36 PKT 2025,GET,https://demo.owasp-juice.shop/CVS/root,200,OK,421,1028,75055
+437,Thu Nov 27 19:30:36 PKT 2025,Thu Nov 27 19:30:37 PKT 2025,GET,https://demo.owasp-juice.shop/server-status,200,OK,423,1032,75055
+438,Thu Nov 27 19:30:37 PKT 2025,Thu Nov 27 19:30:37 PKT 2025,GET,https://demo.owasp-juice.shop/core,403,Forbidden,212,214,199
+439,Thu Nov 27 19:30:37 PKT 2025,Thu Nov 27 19:30:38 PKT 2025,GET,https://demo.owasp-juice.shop/sftp-config.json,200,OK,1054,1032,75055
+440,Thu Nov 27 19:30:38 PKT 2025,Thu Nov 27 19:30:39 PKT 2025,GET,https://demo.owasp-juice.shop/WS_FTP.ini,200,OK,1088,1036,75055
+441,Thu Nov 27 19:30:39 PKT 2025,Thu Nov 27 19:30:40 PKT 2025,GET,https://demo.owasp-juice.shop/ws_ftp.ini,200,OK,773,1036,75055
+442,Thu Nov 27 19:30:40 PKT 2025,Thu Nov 27 19:30:40 PKT 2025,GET,https://demo.owasp-juice.shop/WS_FTP.INI,200,OK,306,1040,75055
+443,Thu Nov 27 19:30:40 PKT 2025,Thu Nov 27 19:30:44 PKT 2025,GET,https://demo.owasp-juice.shop/filezilla.xml,200,OK,3371,1036,75055
+444,Thu Nov 27 19:30:44 PKT 2025,Thu Nov 27 19:30:46 PKT 2025,GET,https://demo.owasp-juice.shop/sitemanager.xml,200,OK,2515,1045,75055
+445,Thu Nov 27 19:30:46 PKT 2025,Thu Nov 27 19:30:48 PKT 2025,GET,https://demo.owasp-juice.shop/FileZilla.xml,200,OK,1889,1036,75055
+446,Thu Nov 27 19:30:48 PKT 2025,Thu Nov 27 19:30:52 PKT 2025,GET,https://demo.owasp-juice.shop/winscp.ini,200,OK,3238,1044,75055
+447,Thu Nov 27 19:30:52 PKT 2025,Thu Nov 27 19:30:52 PKT 2025,GET,https://demo.owasp-juice.shop/WinSCP.ini,200,OK,287,1036,75055
+448,Thu Nov 27 19:30:52 PKT 2025,Thu Nov 27 19:30:52 PKT 2025,GET,https://demo.owasp-juice.shop/.DS_Store,200,OK,377,1036,75055
+449,Thu Nov 27 19:30:52 PKT 2025,Thu Nov 27 19:30:55 PKT 2025,GET,https://demo.owasp-juice.shop/.php_cs.cache,200,OK,2414,1032,75055
+450,Thu Nov 27 19:30:55 PKT 2025,Thu Nov 27 19:31:12 PKT 2025,GET,https://demo.owasp-juice.shop/DEADJOE,200,OK,17248,1040,75055
+451,Thu Nov 27 19:31:12 PKT 2025,Thu Nov 27 19:31:14 PKT 2025,GET,https://demo.owasp-juice.shop/sites/default/private/files/backup_migrate/scheduled/test.txt,200,OK,1745,1029,75055
+452,Thu Nov 27 19:31:14 PKT 2025,Thu Nov 27 19:31:15 PKT 2025,GET,https://demo.owasp-juice.shop/app/etc/local.xml,200,OK,954,1040,75055
+453,Thu Nov 27 19:31:15 PKT 2025,Thu Nov 27 19:31:16 PKT 2025,GET,https://demo.owasp-juice.shop/server.key,200,OK,1371,1032,75055
+454,Thu Nov 27 19:31:16 PKT 2025,Thu Nov 27 19:31:28 PKT 2025,GET,https://demo.owasp-juice.shop/privatekey.key,200,OK,11308,1032,75055
+455,Thu Nov 27 19:31:28 PKT 2025,Thu Nov 27 19:31:33 PKT 2025,GET,https://demo.owasp-juice.shop/myserver.key,200,OK,5586,1037,75055
+456,Thu Nov 27 19:31:33 PKT 2025,Thu Nov 27 19:31:37 PKT 2025,GET,https://demo.owasp-juice.shop/key.pem,200,OK,3770,1036,75055
+457,Thu Nov 27 19:31:37 PKT 2025,Thu Nov 27 19:31:44 PKT 2025,GET,https://demo.owasp-juice.shop/id_rsa,200,OK,6716,1029,75055
+458,Thu Nov 27 19:31:44 PKT 2025,Thu Nov 27 19:31:46 PKT 2025,GET,https://demo.owasp-juice.shop/id_dsa,200,OK,2400,1033,75055
+459,Thu Nov 27 19:31:46 PKT 2025,Thu Nov 27 19:31:49 PKT 2025,GET,https://demo.owasp-juice.shop/.ssh/id_rsa,200,OK,2375,1036,75055
+460,Thu Nov 27 19:31:49 PKT 2025,Thu Nov 27 19:31:53 PKT 2025,GET,https://demo.owasp-juice.shop/.ssh/id_dsa,200,OK,3964,1032,75055
+461,Thu Nov 27 19:32:14 PKT 2025,Thu Nov 27 19:32:17 PKT 2025,GET,https://demo.owasp-juice.shop/vb_test.php,200,OK,2285,1041,75055
+462,Thu Nov 27 19:32:17 PKT 2025,Thu Nov 27 19:32:17 PKT 2025,GET,https://demo.owasp-juice.shop/CHANGELOG.txt,200,OK,837,1036,75055
+463,Thu Nov 27 19:32:17 PKT 2025,Thu Nov 27 19:32:18 PKT 2025,GET,https://demo.owasp-juice.shop/sites/default/files/.ht.sqlite,403,Forbidden,171,214,199
+464,Thu Nov 27 19:32:18 PKT 2025,Thu Nov 27 19:32:22 PKT 2025,GET,https://demo.owasp-juice.shop/composer.json,200,OK,3868,1036,75055
+465,Thu Nov 27 19:32:22 PKT 2025,Thu Nov 27 19:32:24 PKT 2025,GET,https://demo.owasp-juice.shop/composer.lock,200,OK,2004,1029,75055
+466,Thu Nov 27 19:32:24 PKT 2025,Thu Nov 27 19:32:25 PKT 2025,GET,https://demo.owasp-juice.shop/vim_settings.xml,200,OK,1476,1036,75055
+467,Thu Nov 27 19:32:25 PKT 2025,Thu Nov 27 19:32:41 PKT 2025,GET,https://demo.owasp-juice.shop/server-info,200,OK,15391,1032,75055
+468,Thu Nov 27 19:32:41 PKT 2025,Thu Nov 27 19:32:41 PKT 2025,GET,https://demo.owasp-juice.shop/phpinfo.php,200,OK,683,1029,75055
+469,Thu Nov 27 19:32:41 PKT 2025,Thu Nov 27 19:32:42 PKT 2025,GET,https://demo.owasp-juice.shop/info.php,200,OK,307,1028,75055
+470,Thu Nov 27 19:32:42 PKT 2025,Thu Nov 27 19:32:42 PKT 2025,GET,https://demo.owasp-juice.shop/i.php,200,OK,244,1032,75055
+471,Thu Nov 27 19:32:42 PKT 2025,Thu Nov 27 19:32:42 PKT 2025,GET,https://demo.owasp-juice.shop/test.php,200,OK,233,1032,75055
+472,Thu Nov 27 19:32:43 PKT 2025,Thu Nov 27 19:32:43 PKT 2025,GET,https://demo.owasp-juice.shop/_wpeprivate/config.json,200,OK,351,1028,75055
+473,Thu Nov 27 19:32:43 PKT 2025,Thu Nov 27 19:32:43 PKT 2025,GET,https://demo.owasp-juice.shop/_framework/blazor.boot.json,200,OK,227,1028,75055
+474,Thu Nov 27 19:32:43 PKT 2025,Thu Nov 27 19:32:44 PKT 2025,GET,https://demo.owasp-juice.shop/.hg,200,OK,234,1028,75055
+475,Thu Nov 27 19:32:44 PKT 2025,Thu Nov 27 19:32:44 PKT 2025,GET,https://demo.owasp-juice.shop/.bzr,200,OK,705,1028,75055
+476,Thu Nov 27 19:32:44 PKT 2025,Thu Nov 27 19:32:45 PKT 2025,GET,https://demo.owasp-juice.shop/._darcs,200,OK,231,1032,75055
+477,Thu Nov 27 19:32:45 PKT 2025,Thu Nov 27 19:32:45 PKT 2025,GET,https://demo.owasp-juice.shop/BitKeeper,200,OK,695,1032,75055
+478,Thu Nov 27 19:32:45 PKT 2025,Thu Nov 27 19:32:46 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,245,1032,75055
+479,Thu Nov 27 19:32:46 PKT 2025,Thu Nov 27 19:32:47 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,841,1032,75055
+480,Thu Nov 27 19:32:47 PKT 2025,Thu Nov 27 19:32:48 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,1299,1028,75055
+481,Thu Nov 27 19:32:48 PKT 2025,Thu Nov 27 19:32:48 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,239,1040,75055
+482,Thu Nov 27 19:32:48 PKT 2025,Thu Nov 27 19:32:49 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,461,1040,75055
+483,Thu Nov 27 19:32:49 PKT 2025,Thu Nov 27 19:32:49 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,655,1028,75055
+484,Thu Nov 27 19:32:49 PKT 2025,Thu Nov 27 19:32:51 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,1872,1028,75055
+485,Thu Nov 27 19:32:51 PKT 2025,Thu Nov 27 19:32:51 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,242,1032,75055
+486,Thu Nov 27 19:32:51 PKT 2025,Thu Nov 27 19:32:52 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,355,1032,75055
+487,Thu Nov 27 19:32:52 PKT 2025,Thu Nov 27 19:33:06 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,14781,1032,75055
+488,Thu Nov 27 19:33:06 PKT 2025,Thu Nov 27 19:33:10 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,3113,1029,75055
+489,Thu Nov 27 19:33:10 PKT 2025,Thu Nov 27 19:33:11 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,1596,1032,75055

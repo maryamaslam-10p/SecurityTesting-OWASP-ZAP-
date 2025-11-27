@@ -1,0 +1,92 @@
+Processed,ID,Req. Timestamp,Method,URL,Code,Reason,RTT,Size Resp. Header,Size Resp. Body,Highest Alert,Note,Tags
+Out of Scope,175,Thu Nov 27 19:26:28 PKT 2025,GET,https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/changeset?collection=mfcdm-origins-list&bucket=main&_expected=0,403,Forbidden,0,130,40,,false,
+Out of Scope,176,Thu Nov 27 19:26:28 PKT 2025,GET,https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/tracking-protection-lists/82b45f1f-ca6d-4c6b-a4a1-ac6035b06834,403,Forbidden,0,130,40,,false,
+Out of Scope,177,Thu Nov 27 19:26:28 PKT 2025,GET,https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/tracking-protection-lists/82b45f1f-ca6d-4c6b-a4a1-ac6035b06834,403,Forbidden,0,130,40,,false,
+Out of Scope,178,Thu Nov 27 19:26:28 PKT 2025,GET,https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/tracking-protection-lists/82b45f1f-ca6d-4c6b-a4a1-ac6035b06834,403,Forbidden,0,130,40,,false,
+Out of Scope,179,Thu Nov 27 19:26:28 PKT 2025,GET,https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/tracking-protection-lists/82b45f1f-ca6d-4c6b-a4a1-ac6035b06834,403,Forbidden,0,130,40,,false,
+Processed,180,Thu Nov 27 19:26:28 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,774,1033,75055,Medium,false,"Script, Comment"
+Processed,181,Thu Nov 27 19:26:29 PKT 2025,GET,https://demo.owasp-juice.shop/runtime.js,200,OK,187,1038,3339,Medium,false,
+Processed,182,Thu Nov 27 19:26:29 PKT 2025,GET,https://demo.owasp-juice.shop/polyfills.js,200,OK,221,1040,34844,Medium,false,
+Processed,183,Thu Nov 27 19:26:29 PKT 2025,GET,https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js,200,OK,563,960,20808,Medium,false,Comment
+Processed,189,Thu Nov 27 19:26:29 PKT 2025,GET,https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css,200,OK,562,947,4064,Medium,false,
+Processed,190,Thu Nov 27 19:26:29 PKT 2025,GET,https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js,200,OK,610,957,85578,Medium,false,"Script, Comment"
+Processed,193,Thu Nov 27 19:26:29 PKT 2025,GET,https://demo.owasp-juice.shop/main.js,200,OK,1383,1043,450237,Medium,false,Upload
+Processed,194,Thu Nov 27 19:26:32 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/favicon_js.ico,200,OK,294,1023,15086,Medium,false,
+Processed,195,Thu Nov 27 19:26:30 PKT 2025,GET,https://demo.owasp-juice.shop/styles.css,200,OK,4052,1028,640267,Medium,false,Comment
+Processed,196,Thu Nov 27 19:26:29 PKT 2025,GET,https://demo.owasp-juice.shop/vendor.js,200,OK,5239,1045,1692128,Medium,false,Comment
+Processed,197,Thu Nov 27 19:26:35 PKT 2025,GET,https://demo.owasp-juice.shop/assets/i18n/en.json,200,OK,310,1034,33094,Medium,false,JSON
+Processed,199,Thu Nov 27 19:26:35 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jNSQ,200,OK,432,790,96,Low,false,
+Processed,201,Thu Nov 27 19:26:35 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-version,200,OK,178,943,20,Medium,false,JSON
+Processed,204,Thu Nov 27 19:26:35 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-version,200,OK,436,944,20,Medium,false,JSON
+Processed,205,Thu Nov 27 19:26:35 PKT 2025,GET,https://demo.owasp-juice.shop/api/Challenges/?name=Score%20Board,200,OK,182,949,448,Medium,false,JSON
+Processed,208,Thu Nov 27 19:26:35 PKT 2025,GET,https://demo.owasp-juice.shop/api/Challenges/?name=Score%20Board,200,OK,497,950,448,Medium,false,JSON
+Processed,209,Thu Nov 27 19:26:35 PKT 2025,GET,https://demo.owasp-juice.shop/rest/languages,200,OK,488,952,4858,Medium,false,JSON
+Processed,210,Thu Nov 27 19:26:35 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,200,OK,309,952,21730,Medium,false,JSON
+Processed,211,Thu Nov 27 19:26:35 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,200,OK,602,953,21730,Medium,false,JSON
+Processed,212,Thu Nov 27 19:26:36 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,200,OK,199,952,21730,Medium,false,JSON
+Processed,213,Thu Nov 27 19:26:35 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,200,OK,312,952,21730,Medium,false,JSON
+Processed,214,Thu Nov 27 19:26:36 PKT 2025,GET,https://demo.owasp-juice.shop/rest/products/search?q=,200,OK,200,951,9346,Medium,false,JSON
+Processed,216,Thu Nov 27 19:26:36 PKT 2025,GET,https://demo.owasp-juice.shop/api/Quantitys/,200,OK,200,951,6258,Medium,false,JSON
+Processed,218,Thu Nov 27 19:26:36 PKT 2025,POST,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jNaT&sid=DFOVkahhzHWAV7cRAGrT,200,OK,185,776,2,Medium,false,
+Processed,219,Thu Nov 27 19:26:36 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jNad&sid=DFOVkahhzHWAV7cRAGrT,200,OK,167,793,32,Medium,false,
+Processed,220,Thu Nov 27 19:26:36 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=websocket&sid=DFOVkahhzHWAV7cRAGrT,400,Bad Request,188,757,34,Medium,false,JSON
+Processed,221,Thu Nov 27 19:26:36 PKT 2025,GET,https://demo.owasp-juice.shop/MaterialIcons-Regular.woff2,200,OK,318,994,60840,Medium,false,Comment
+Processed,222,Thu Nov 27 19:26:36 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,304,Not Modified,173,869,0,Medium,false,
+Processed,223,Thu Nov 27 19:26:36 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/images/JuiceShop_Logo.png,200,OK,486,994,75029,Medium,false,Comment
+Processed,225,Thu Nov 27 19:26:36 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/images/products/hacked.jpg,200,OK,288,1032,75055,Medium,false,"Script, Comment"
+Out of Scope,227,Thu Nov 27 19:26:41 PKT 2025,GET,https://www.youtube.com/watch?v=9PnbKL3wuH4,403,Forbidden,0,130,40,,false,
+Out of Scope,228,Thu Nov 27 19:26:41 PKT 2025,GET,https://www.youtube.com/favicon.ico,403,Forbidden,0,130,40,,false,
+Out of Scope,229,Thu Nov 27 19:26:43 PKT 2025,GET,https://owasp.org/,403,Forbidden,0,130,40,,false,
+Out of Scope,230,Thu Nov 27 19:26:43 PKT 2025,GET,https://owasp.org/favicon.ico,403,Forbidden,0,130,40,,false,
+Out of Scope,231,Thu Nov 27 19:26:44 PKT 2025,GET,https://owasp-juice.shop/,403,Forbidden,0,130,40,,false,
+Out of Scope,232,Thu Nov 27 19:26:45 PKT 2025,GET,https://owasp-juice.shop/favicon.ico,403,Forbidden,0,130,40,,false,
+Processed,233,Thu Nov 27 19:26:46 PKT 2025,GET,https://demo.owasp-juice.shop/tutorial.js,200,OK,901,1049,36237,Medium,false,Script
+Processed,234,Thu Nov 27 19:26:47 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,304,Not Modified,396,873,0,Medium,false,
+Processed,235,Thu Nov 27 19:26:47 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/images/hackingInstructor.png,200,OK,613,995,824,Medium,false,
+Out of Scope,236,Thu Nov 27 19:26:50 PKT 2025,GET,https://firefox.settings.services.mozilla.com/v1/buckets/monitor/collections/changes/changeset?_expected=0,403,Forbidden,0,130,40,,false,
+Out of Scope,237,Thu Nov 27 19:26:52 PKT 2025,GET,https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/tracking-protection-lists/2b0b4901-68a6-4399-a073-519c9ef3b5b2,403,Forbidden,0,130,40,,false,
+Out of Scope,238,Thu Nov 27 19:26:52 PKT 2025,GET,https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/tracking-protection-lists/2b0b4901-68a6-4399-a073-519c9ef3b5b2,403,Forbidden,0,130,40,,false,
+Out of Scope,239,Thu Nov 27 19:26:52 PKT 2025,GET,https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/tracking-protection-lists/2b0b4901-68a6-4399-a073-519c9ef3b5b2,403,Forbidden,0,130,40,,false,
+Out of Scope,240,Thu Nov 27 19:26:53 PKT 2025,GET,https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/tracking-protection-lists/2b0b4901-68a6-4399-a073-519c9ef3b5b2,403,Forbidden,0,130,40,,false,
+Out of Scope,241,Thu Nov 27 19:26:53 PKT 2025,GET,https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/mfcdm-origins-list/changeset?_expected=1750871406038,403,Forbidden,0,130,40,,false,
+Processed,242,Thu Nov 27 19:26:53 PKT 2025,GET,https://demo.owasp-juice.shop/,200,OK,709,1037,75055,Medium,false,"Script, Comment"
+Processed,243,Thu Nov 27 19:26:54 PKT 2025,GET,https://demo.owasp-juice.shop/runtime.js,200,OK,204,1054,3339,Medium,false,
+Processed,244,Thu Nov 27 19:26:54 PKT 2025,GET,https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css,200,OK,521,945,4064,Medium,false,
+Processed,245,Thu Nov 27 19:26:54 PKT 2025,GET,https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js,200,OK,522,960,20808,Medium,false,Comment
+Processed,246,Thu Nov 27 19:26:54 PKT 2025,GET,https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js,200,OK,610,969,85578,Medium,false,"Script, Comment"
+Processed,247,Thu Nov 27 19:26:54 PKT 2025,GET,https://demo.owasp-juice.shop/polyfills.js,200,OK,684,1045,34844,Medium,false,
+Processed,248,Thu Nov 27 19:26:54 PKT 2025,GET,https://demo.owasp-juice.shop/main.js,200,OK,2140,1047,450237,Medium,false,Upload
+Processed,249,Thu Nov 27 19:26:54 PKT 2025,GET,https://demo.owasp-juice.shop/vendor.js,200,OK,2559,1061,1692128,Medium,false,Comment
+Processed,250,Thu Nov 27 19:26:58 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/favicon_js.ico,200,OK,322,1019,15086,Medium,false,
+Processed,251,Thu Nov 27 19:26:58 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-version,200,OK,178,947,20,Medium,false,JSON
+Processed,252,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/rest/languages,200,OK,197,951,4858,Medium,false,JSON
+Processed,253,Thu Nov 27 19:26:58 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jT4p,200,OK,913,794,96,Low,false,
+Processed,254,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-version,200,OK,182,947,20,Medium,false,JSON
+Processed,255,Thu Nov 27 19:26:58 PKT 2025,GET,https://demo.owasp-juice.shop/api/Challenges/?name=Score%20Board,200,OK,541,950,448,Medium,false,JSON
+Processed,256,Thu Nov 27 19:26:58 PKT 2025,GET,https://demo.owasp-juice.shop/assets/i18n/en.json,200,OK,1111,1039,33094,Medium,false,JSON
+Processed,257,Thu Nov 27 19:26:58 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,200,OK,685,953,21730,Medium,false,JSON
+Processed,258,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/api/Challenges/?name=Score%20Board,200,OK,182,949,448,Medium,false,JSON
+Processed,259,Thu Nov 27 19:26:58 PKT 2025,GET,https://demo.owasp-juice.shop/font-mfizz.woff,200,OK,964,994,40904,Medium,false,
+Processed,260,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,200,OK,300,952,21730,Medium,false,JSON
+Processed,261,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,200,OK,195,952,21730,Medium,false,JSON
+Processed,262,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,200,OK,321,952,21730,Medium,false,JSON
+Processed,263,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/api/Quantitys/,200,OK,197,951,6258,Medium,false,JSON
+Processed,264,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/rest/products/search?q=,200,OK,182,951,9346,Medium,false,JSON
+Processed,265,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/images/JuiceShop_Logo.png,200,OK,453,994,75029,Medium,false,Comment
+Processed,266,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jTQP&sid=0av_o2UVmCn64idZAGt3,200,OK,336,793,32,Medium,false,
+Processed,267,Thu Nov 27 19:26:59 PKT 2025,POST,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jTQE&sid=0av_o2UVmCn64idZAGt3,200,OK,348,776,2,Medium,false,
+Processed,268,Thu Nov 27 19:26:59 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=websocket&sid=0av_o2UVmCn64idZAGt3,400,Bad Request,299,757,34,Medium,false,JSON
+Processed,269,Thu Nov 27 19:27:00 PKT 2025,GET,https://demo.owasp-juice.shop/rest/admin/application-configuration,304,Not Modified,194,869,0,Medium,false,
+Processed,270,Thu Nov 27 19:27:00 PKT 2025,GET,https://demo.owasp-juice.shop/assets/public/images/products/hacked.jpg,200,OK,424,1032,75055,Medium,false,"Script, Comment"
+I/O Error,271,Thu Nov 27 19:26:36 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jNk-&sid=DFOVkahhzHWAV7cRAGrT,504,Gateway Timeout,24249,94,253,,false,
+Processed,272,Thu Nov 27 19:27:00 PKT 2025,POST,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jTg5&sid=DFOVkahhzHWAV7cRAGrT,200,OK,178,784,2,Medium,false,
+Processed,273,Thu Nov 27 19:26:56 PKT 2025,GET,https://demo.owasp-juice.shop/styles.css,200,OK,5012,1028,640267,Medium,false,Comment
+Processed,274,Thu Nov 27 19:27:01 PKT 2025,GET,https://demo.owasp-juice.shop/MaterialIcons-Regular.woff2,200,OK,472,1002,60840,Medium,false,Comment
+Processed,275,Thu Nov 27 19:27:02 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jTzY,200,OK,190,793,96,Low,false,
+Processed,276,Thu Nov 27 19:27:02 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jU0k&sid=Uu7KOIOQA7xGvdaXAGuK,200,OK,241,793,32,Medium,false,
+Processed,277,Thu Nov 27 19:27:02 PKT 2025,POST,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jU0i&sid=Uu7KOIOQA7xGvdaXAGuK,200,OK,186,776,2,Medium,false,
+Processed,278,Thu Nov 27 19:27:02 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=websocket&sid=Uu7KOIOQA7xGvdaXAGuK,400,Bad Request,199,757,34,Medium,false,JSON
+Out of Scope,279,Thu Nov 27 19:27:06 PKT 2025,GET,https://www.youtube.com/watch?v=9PnbKL3wuH4,403,Forbidden,0,130,40,,false,
+Out of Scope,280,Thu Nov 27 19:27:06 PKT 2025,GET,https://www.youtube.com/favicon.ico,403,Forbidden,0,130,40,,false,
+I/O Error,281,Thu Nov 27 19:27:00 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jTWB&sid=0av_o2UVmCn64idZAGt3,504,Gateway Timeout,24292,94,253,,false,
+I/O Error,282,Thu Nov 27 19:27:02 PKT 2025,GET,https://demo.owasp-juice.shop/socket.io/?EIO=4&transport=polling&t=Ph5jU4y&sid=Uu7KOIOQA7xGvdaXAGuK,504,Gateway Timeout,24738,94,253,,false,
